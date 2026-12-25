@@ -18,7 +18,7 @@ This is a non-denominational Christian Bible study. The author uses the New Inte
 
 # Studies
 
-There are year-long studies for you to choose. Each study has a topic for every month of the year. There are Bible verses for each week of the month. 
+There are several year-long studies for you to choose. Each study has a topic for every month of the year. There are Bible verses for each week of the month.
 
 *Even though these studies were written in years past, do not hesitate to (re)visit them as often as you feel led to do so.*
 
@@ -29,6 +29,9 @@ There are year-long studies for you to choose. Each study has a topic for every 
 <button class="btn btn-default"><a href="study-3.qmd">Study 3</a></button>
 
 <button class="btn btn-default"><a href="study-4.qmd">Study 4</a></button>
+
+<button class="btn btn-default"><a href="study-5.qmd">Study 5</a></button>
+
 
 # Study Tips 
 

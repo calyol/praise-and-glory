@@ -1,0 +1,21 @@
+---
+title: "Study 5"
+listing:
+  contents: posts/study-5
+  sort: "title"
+  type: grid
+page-layout: full
+title-block-banner: true
+---
+
+<img class="circular_image" src=images/grand-canyon.jpg>
+
+<br>
+
+::: {.callout-note appearance="simple"}
+
+You may notice that this study's format is a bit different from the previous four studies. However, there is still one topic for each month, and one verse for each week of the month.
+
+:::
+
+<br>
