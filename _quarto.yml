@@ -7,6 +7,7 @@ website:
   navbar:
     right:
       - icon: house-door
+        text: Home
         href: index.qmd
       - icon: book
         text: "Studies"
